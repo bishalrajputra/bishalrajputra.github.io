@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bishal Rajputra - Video Editor & Creator</title>
+<meta name="description" content="Bishal Rajputra - video editor and creator from Nepal. Ads, reels, cinematic edits and free editing tools.">
+<link rel="icon" href="images/favicon.svg">
+<style>
+  :root{--bg:#0b0a14;--card:#15131f;--line:#262236;--txt:#f1effa;--dim:#a39fb8;--a:#8b5cf6;--b:#3b82f6;--c:#f59e0b}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 "Segoe UI",system-ui,-apple-system,"Nirmala UI",sans-serif}
+  a{color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+  nav{position:sticky;top:0;z-index:10;background:rgba(11,10,20,.78);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:22px;height:62px}
+  .logo{font-weight:800;font-size:18px;letter-spacing:.3px;text-decoration:none;display:flex;align-items:center;gap:10px}
+  .logo i{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--a),var(--b));display:grid;place-items:center;font-style:normal;font-size:15px}
+  nav .sp{flex:1}
+  nav a.l{color:var(--dim);text-decoration:none;font-weight:600;font-size:15px}
+  nav a.l:hover{color:var(--txt)}
+  .hero{position:relative;overflow:hidden;padding:96px 0 80px}
+  .hero::before{content:"";position:absolute;width:780px;height:780px;right:-220px;top:-320px;background:radial-gradient(circle,rgba(139,92,246,.35),transparent 62%)}
+  .hero::after{content:"";position:absolute;width:620px;height:620px;left:-240px;bottom:-360px;background:radial-gradient(circle,rgba(59,130,246,.25),transparent 62%)}
+  .hero .wrap{position:relative;z-index:1}
+  .kicker{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:30px;padding:6px 14px;color:var(--dim);font-size:14px}
+  .kicker b{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 10px #22c55e}
+  h1{font-size:clamp(42px,7vw,84px);line-height:1.02;margin:20px 0 14px;letter-spacing:-1.5px;font-weight:900}
+  h1 span{background:linear-gradient(90deg,#c4b5fd,#8b5cf6 40%,#60a5fa);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{font-size:clamp(17px,2.2vw,21px);color:var(--dim);max-width:640px;margin:0 0 30px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:700;text-decoration:none;border:1px solid var(--line);background:rgba(255,255,255,.04);cursor:pointer;font:inherit;font-weight:700;color:var(--txt)}
+  .btn.p{background:linear-gradient(135deg,var(--a),var(--b));border:0;box-shadow:0 10px 30px rgba(139,92,246,.35)}
+  .btn:hover{transform:translateY(-1px)}
+  .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:36px}
+  .skills span{border:1px solid var(--line);border-radius:30px;padding:6px 13px;font-size:13.5px;color:#d6d2ea;background:rgba(255,255,255,.03)}
+  section{padding:70px 0}
+  h2{font-size:clamp(30px,4vw,42px);margin:0 0 8px;letter-spacing:-.5px}
+  .sub{color:var(--dim);margin:0 0 26px}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+  .f{border:1px solid var(--line);background:transparent;color:var(--dim);border-radius:30px;padding:8px 16px;font:inherit;font-size:14.5px;font-weight:600;cursor:pointer}
+  .f.on{background:var(--txt);color:var(--bg);border-color:var(--txt)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+  .card:hover{transform:translateY(-4px);border-color:#3b3456}
+  .thumb{position:relative;aspect-ratio:16/10;background:#1d1a2b;overflow:hidden;cursor:default}
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .thumb.play{cursor:pointer}
+  .thumb.play::after{content:"▶";position:absolute;inset:0;margin:auto;width:62px;height:62px;border-radius:50%;background:rgba(0,0,0,.55);display:grid;place-items:center;font-size:22px;padding-left:4px;border:2px solid rgba(255,255,255,.7)}
+  .badge{position:absolute;left:12px;top:12px;background:rgba(11,10,20,.8);border:1px solid rgba(255,255,255,.15);border-radius:20px;padding:3px 11px;font-size:12.5px;font-weight:700}
+  .status{position:absolute;right:12px;top:12px;background:var(--c);color:#1a1200;border-radius:20px;padding:3px 11px;font-size:12.5px;font-weight:800}
+  .body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .body h3{margin:0;font-size:20px;line-height:1.25}
+  .body p{margin:0;color:var(--dim);font-size:15px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tags span{font-size:12px;color:#c9c3e6;background:#221e33;border-radius:6px;padding:2px 8px}
+  .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+  .acts .btn{padding:9px 14px;font-size:14px;border-radius:10px}
+  .empty{border:1px dashed var(--line);border-radius:18px;padding:40px;text-align:center;color:var(--dim)}
+  .about{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+  .about .box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+  .about ul{margin:0;padding-left:20px;color:#d6d2ea}
+  .about li{margin:6px 0}
+  footer{border-top:1px solid var(--line);padding:30px 0;color:var(--dim);font-size:14px}
+  footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+  #modal{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+  #modal.on{display:flex}
+  #modal video{max-width:100%;max-height:88vh;border-radius:14px;background:#000}
+  #modal button{position:absolute;top:16px;right:20px;background:none;border:0;color:#fff;font-size:34px;cursor:pointer}
+  .yt{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+  .yv{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .2s,border-color .2s;text-align:left;padding:0;color:inherit;font:inherit}
+  .yv:hover{transform:translateY(-3px);border-color:#3b3456}
+  .yv .im{position:relative;aspect-ratio:9/16;background:#000}
+  .yv.wide{grid-column:span 2}.yv.wide .im{aspect-ratio:16/9}
+  .yv img{width:100%;height:100%;object-fit:cover;display:block}
+  .yv .im::after{content:"▶";position:absolute;right:10px;bottom:10px;width:38px;height:38px;border-radius:50%;background:rgba(255,0,0,.85);display:grid;place-items:center;font-size:14px;padding-left:3px}
+  .yv .fm{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.7);border-radius:6px;padding:1px 8px;font-size:11.5px;font-weight:700}
+  .yv p{margin:0;padding:10px 12px 12px;font-size:14px;font-weight:600;line-height:1.35}
+  #modal iframe{width:min(92vw,1100px);aspect-ratio:16/9;border:0;border-radius:14px;background:#000}
+  #modal iframe.reel{width:auto;height:86vh;aspect-ratio:9/16;max-width:92vw}
+  @media (max-width:520px){ .yt{grid-template-columns:1fr 1fr} .yv.wide{grid-column:span 2} }
+  @media (max-width:800px){ .about{grid-template-columns:1fr} nav a.l.hide{display:none} .hero{padding:70px 0 56px} }
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#"><i>BR</i><span id="navName">Bishal Rajputra</span></a>
+  <span class="sp"></span>
+  <a class="l" href="#projects">Projects</a>
+  <a class="l hide" href="#about">About</a>
+  <a class="l" href="#contact">Contact</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <span class="kicker"><b></b><span id="place">Nepal</span> · open for projects</span>
+  <h1>Hi, I'm <span id="heroName">Bishal Rajputra</span>.<br><span id="heroTitle">Video Editor & Creator</span></h1>
+  <p class="lead" id="intro"></p>
+  <div class="btns">
+    <a class="btn p" href="#projects">See my projects →</a>
+    <a class="btn" href="#contact">Work with me</a>
+  </div>
+  <div class="skills" id="skills"></div>
+</div></header>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <p class="sub">Tools, games, video edits and apps I make. New ones are added here.</p>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="work" style="padding-top:20px"><div class="wrap">
+  <h2>Video work</h2>
+  <p class="sub">Ads and films I edited, published on <a href="https://www.youtube.com/@CreativeGuruNetwork" target="_blank" rel="noopener">Creative Guru Network</a>. Tap any video to watch.</p>
+  <div class="filters" id="ytFilters"></div>
+  <div class="yt" id="yt"></div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+  <div>
+    <h2>About me</h2>
+    <p class="sub" style="font-size:17px">I turn raw footage into ads that stop the scroll: a strong hook in the first second, big clear Nepali text, smooth motion graphics and sound that tells the story.</p>
+    <p class="sub" style="font-size:17px">I also build free tools so anyone in Nepal can make good-looking videos without expensive software.</p>
+  </div>
+  <div class="box">
+    <h3 style="margin-top:0">What I do</h3>
+    <ul>
+      <li>Product & service ads (Facebook, Instagram, TikTok, YouTube)</li>
+      <li>Reels and Shorts with Nepali and English titles</li>
+      <li>Cinematic and documentary-style edits</li>
+      <li>Motion graphics, 3D titles, sound design</li>
+      <li>Free editing tools and apps</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Let's work together</h2>
+  <p class="sub">Need an ad, a reel or a full video edit? Send me a message.</p>
+  <div class="btns" id="links"></div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© <span id="year"></span> <span id="footName">Bishal Rajputra</span>. Made in Nepal.</span>
+  <a href="#">Back to top ↑</a>
+</div></footer>
+
+<div id="modal"><button aria-label="Close">×</button><video controls playsinline></video><iframe allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen hidden></iframe></div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const ORDER = ["All", "Tools", "Games", "Video Edits", "Apps"];
+let DATA = { profile: {}, projects: [] }, filter = "All";
+
+fetch("projects.json", { cache: "no-store" }).then((r) => r.json()).then((d) => { DATA = d; render(); });
+
+function render() {
+  const p = DATA.profile || {};
+  for (const id of ["navName", "heroName", "footName"]) $(id).textContent = p.name || "Bishal Rajputra";
+  $("heroTitle").textContent = p.title || ""; $("place").textContent = p.studio || p.place || "Nepal";
+  $("intro").textContent = p.intro || "";
+  $("skills").innerHTML = (p.skills || []).map((s) => `<span>${esc(s)}</span>`).join("");
+  $("links").innerHTML = (p.links || []).map((l, i) => `<a class="btn ${i ? "" : "p"}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("");
+  $("year").textContent = new Date().getFullYear();
+  const cats = ORDER.filter((c) => c === "All" || ORDER.includes(c));
+  $("filters").innerHTML = cats.map((c) => {
+    const n = c === "All" ? DATA.projects.length : DATA.projects.filter((x) => x.category === c).length;
+    return `<button class="f ${c === filter ? "on" : ""}" data-c="${c}">${c} <span style="opacity:.6">${n}</span></button>`;
+  }).join("");
+  const list = DATA.projects.filter((x) => filter === "All" || x.category === filter);
+  $("grid").innerHTML = list.length ? list.map(card).join("") : `<div class="empty">Coming soon: ${esc(filter)} projects are on the way.</div>`;
+}
+function card(x, i) {
+  const idx = DATA.projects.indexOf(x);
+  return `<article class="card">
+    <div class="thumb ${x.video ? "play" : ""}" ${x.video ? `data-v="${idx}"` : ""}>
+      <img src="${esc(x.image)}" alt="${esc(x.title)}" loading="lazy">
+      <span class="badge">${esc(x.category)}</span>${x.status ? `<span class="status">${esc(x.status)}</span>` : ""}
+    </div>
+    <div class="body">
+      <h3>${esc(x.title)}</h3>
+      <p>${esc(x.description)}</p>
+      <div class="tags">${(x.tags || []).map((t) => `<span>${esc(t)}</span>`).join("")}</div>
+      <div class="acts">
+        ${x.video ? `<button class="btn p" data-v="${idx}">▶ Watch</button>` : ""}
+        ${(x.buttons || []).map((b, j) => `<a class="btn ${j || x.video ? "" : "p"}" href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.label)} ↗</a>`).join("")}
+      </div>
+    </div>
+  </article>`;
+}
+let ytFilter = "All";
+function renderYT() {
+  const list = DATA.youtube || [];
+  const groups = ["All", ...new Set(list.map((x) => x.group)), "Reels", "Wide"];
+  $("ytFilters").innerHTML = groups.map((g) => {
+    const n = list.filter((x) => g === "All" || x.group === g || (g === "Reels" && x.format === "reel") || (g === "Wide" && x.format === "wide")).length;
+    return `<button class="f ${g === ytFilter ? "on" : ""}" data-g="${esc(g)}">${esc(g)} <span style="opacity:.6">${n}</span></button>`;
+  }).join("");
+  const show = list.filter((x) => ytFilter === "All" || x.group === ytFilter || (ytFilter === "Reels" && x.format === "reel") || (ytFilter === "Wide" && x.format === "wide"));
+  $("yt").innerHTML = show.map((x) => `<button class="yv ${x.format === "wide" ? "wide" : ""}" data-y="${esc(x.id)}" data-f="${x.format}">
+    <div class="im"><img src="https://i.ytimg.com/vi/${esc(x.id)}/${x.format === "wide" ? "hqdefault" : "oardefault"}.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${esc(x.id)}/hqdefault.jpg'" alt="" loading="lazy"><span class="fm">${x.format === "reel" ? "Reel" : "Wide"}</span></div>
+    <p>${esc(x.title)}</p></button>`).join("");
+}
+const _render = render; render = function () { _render(); renderYT(); };
+document.addEventListener("click", (e) => {
+  const f = e.target.closest("[data-c]"); if (f) { filter = f.dataset.c; render(); return; }
+  const g = e.target.closest("[data-g]"); if (g) { ytFilter = g.dataset.g; renderYT(); return; }
+  const y = e.target.closest("[data-y]");
+  if (y) { const m = $("modal"), fr = m.querySelector("iframe"); m.querySelector("video").hidden = true; fr.hidden = false; fr.className = y.dataset.f === "reel" ? "reel" : ""; fr.src = `https://www.youtube-nocookie.com/embed/${y.dataset.y}?autoplay=1&rel=0`; m.classList.add("on"); return; }
+  const v = e.target.closest("[data-v]");
+  if (v) { const m = $("modal"), vid = m.querySelector("video"); m.querySelector("iframe").hidden = true; vid.hidden = false; vid.src = DATA.projects[Number(v.dataset.v)].video; m.classList.add("on"); vid.play(); }
+});
+const closeModal = () => { const m = $("modal"), vid = m.querySelector("video"), fr = m.querySelector("iframe"); vid.pause(); vid.removeAttribute("src"); vid.load(); fr.src = "about:blank"; m.classList.remove("on"); };
+$("modal").querySelector("button").onclick = closeModal;
+$("modal").onclick = (e) => { if (e.target.id === "modal") closeModal(); };
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+</script>
+</body>
+</html>
