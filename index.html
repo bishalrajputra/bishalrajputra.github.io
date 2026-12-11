@@ -68,6 +68,12 @@
   #modal.on{display:flex}
   #modal video{max-width:100%;max-height:88vh;border-radius:14px;background:#000}
   #modal button{position:absolute;top:16px;right:20px;background:none;border:0;color:#fff;font-size:34px;cursor:pointer}
+  .contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .ci{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;transition:border-color .2s,transform .2s}
+  a.ci:hover{border-color:#3b3456;transform:translateY(-2px)}
+  .ci i{font-style:normal;width:44px;height:44px;flex:none;border-radius:12px;display:grid;place-items:center;font-size:20px;background:linear-gradient(135deg,var(--a),var(--b))}
+  .ci small{display:block;color:var(--dim);font-size:13px}
+  .ci b{font-size:16px;word-break:break-word}
   .yt{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
   .yv{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .2s,border-color .2s;text-align:left;padding:0;color:inherit;font:inherit}
   .yv:hover{transform:translateY(-3px);border-color:#3b3456}
@@ -137,8 +143,9 @@
 
 <section id="contact"><div class="wrap">
   <h2>Let's work together</h2>
-  <p class="sub">Need an ad, a reel or a full video edit? Send me a message.</p>
-  <div class="btns" id="links"></div>
+  <p class="sub">Need an ad, a reel or a full video edit? Call, WhatsApp or email me.</p>
+  <div class="contact" id="contact-cards"></div>
+  <div class="btns" id="links" style="margin-top:22px"></div>
 </div></section>
 
 <footer><div class="wrap">
@@ -163,6 +170,13 @@ function render() {
   $("intro").textContent = p.intro || "";
   $("skills").innerHTML = (p.skills || []).map((s) => `<span>${esc(s)}</span>`).join("");
   $("links").innerHTML = (p.links || []).map((l, i) => `<a class="btn ${i ? "" : "p"}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("");
+  const c = p.contact || {}, ph = String(c.phone || "").replace(/\D/g, "");
+  $("contact-cards").innerHTML = [
+    c.phone && `<a class="ci" href="tel:+977${ph}"><i>📞</i><span><small>Call</small><b>+977 ${esc(c.phone)}</b></span></a>`,
+    c.phone && `<a class="ci" href="https://wa.me/977${ph}" target="_blank" rel="noopener"><i>💬</i><span><small>WhatsApp</small><b>+977 ${esc(c.phone)}</b></span></a>`,
+    c.email && `<a class="ci" href="mailto:${esc(c.email)}"><i>✉️</i><span><small>Email</small><b>${esc(c.email)}</b></span></a>`,
+    c.address && `<a class="ci" href="https://www.google.com/maps/search/${encodeURIComponent(c.address)}" target="_blank" rel="noopener"><i>📍</i><span><small>Address</small><b>${esc(c.address)}</b></span></a>`,
+  ].filter(Boolean).join("");
   $("year").textContent = new Date().getFullYear();
   const cats = ORDER.filter((c) => c === "All" || ORDER.includes(c));
   $("filters").innerHTML = cats.map((c) => {

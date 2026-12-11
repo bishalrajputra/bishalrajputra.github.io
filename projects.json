@@ -1,292 +1,299 @@
 {
-  "profile": {
-    "name": "Bishal Rajputra",
-    "title": "Video Editor & Creator",
-    "place": "Nepal",
-    "intro": "I edit ads, reels and cinematic videos for brands in Nepal, and I build free tools that make video editing easy for everyone.",
-    "skills": [
-      "Ad videos",
-      "Reels & Shorts",
-      "Cinematic edits",
-      "Motion graphics",
-      "Nepali text & titles",
-      "Premiere Pro",
-      "After Effects",
-      "DaVinci Resolve",
-      "CapCut"
-    ],
-    "links": [
-      {
-        "label": "YouTube - Creative Guru Network",
-        "url": "https://www.youtube.com/@CreativeGuruNetwork"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/horseeditingcomputer-lgtm"
-      }
-    ],
-    "studio": "Creative Guru Network · Putalisadak, Kathmandu"
-  },
-  "projects": [
-    {
-      "title": "Bishal Rajputra Video Editor",
-      "category": "Tools",
-      "image": "images/video-editor.svg",
-      "description": "A free, simple video editor in your browser: upload a video, add animated Nepali or English text, music and sound effects, and export an MP4. Your video never leaves your phone or computer.",
-      "tags": [
-        "Web app",
-        "Free",
-        "Nepali text"
-      ],
-      "status": "Coming soon",
-      "buttons": [
-        {
-          "label": "Open editor",
-          "url": "https://horseeditingcomputer-lgtm.github.io/video-editor/"
-        }
-      ]
-    },
-    {
-      "title": "Text Animator",
-      "category": "Tools",
-      "image": "images/text-animator.svg",
-      "description": "Type a title, pick one of 8 looks and 10 animations, and render a transparent video ready for Premiere Pro. Made for ad editors (Windows).",
-      "tags": [
-        "Windows",
-        "Premiere Pro",
-        "Open source"
-      ],
-      "buttons": [
-        {
-          "label": "Get it on GitHub",
-          "url": "https://github.com/horseeditingcomputer-lgtm/text-animator"
-        }
-      ]
-    },
-    {
-      "title": "7 Horse Education - Japan July Intake",
-      "category": "Video Edits",
-      "image": "images/japan-intake.jpg",
-      "video": "videos/japan-july-intake.mp4",
-      "description": "Study-abroad ad: presenter on a studio background with photo walls, popping 3D cards, smooth zooms and big Nepali titles.",
-      "tags": [
-        "Ad",
-        "9:16 Reel",
-        "Motion graphics"
-      ],
-      "buttons": []
-    }
-  ],
-  "youtube": [
-    {
-      "id": "TWO9lkN-9bY",
-      "title": "Zooming From Earth - Location Trend",
-      "group": "Cinematic & culture",
-      "format": "reel"
-    },
-    {
-      "id": "SXkzud2AkQI",
-      "title": "Japan Visa Grant Promotion",
-      "group": "Education ads",
-      "format": "reel"
-    },
-    {
-      "id": "L8yqQwexdIM",
-      "title": "Japan Ads - Consultancy",
-      "group": "Education ads",
-      "format": "reel"
-    },
-    {
-      "id": "x6ZxrAz5OBY",
-      "title": "Portable Folding Table - Online Shopping",
-      "group": "Product & brand ads",
-      "format": "reel"
-    },
-    {
-      "id": "gfSa8QygjM4",
-      "title": "Portable Spray Gun - Online Shopping",
-      "group": "Product & brand ads",
-      "format": "reel"
-    },
-    {
-      "id": "_sxUZL2m1sQ",
-      "title": "Production Agency Ads",
-      "group": "Product & brand ads",
-      "format": "reel"
-    },
-    {
-      "id": "qnsS-Vg_euw",
-      "title": "Jewellery Ads - Online Shopping",
-      "group": "Product & brand ads",
-      "format": "reel"
-    },
-    {
-      "id": "7mrSXZl0JpU",
-      "title": "Study in South Korea - Consultancy",
-      "group": "Education ads",
-      "format": "reel"
-    },
-    {
-      "id": "SPO2vnnY3bo",
-      "title": "Global Mind - UK",
-      "group": "Education ads",
-      "format": "reel"
-    },
-    {
-      "id": "hhaIxrHxavc",
-      "title": "Global Mind Consultancy - Japan",
-      "group": "Education ads",
-      "format": "reel"
-    },
-    {
-      "id": "GUrpzE2C0ok",
-      "title": "Ishqu Production Ads",
-      "group": "Product & brand ads",
-      "format": "reel"
-    },
-    {
-      "id": "uJOPX6chndA",
-      "title": "श्री ५ पृथ्वीनारायण शाहको जीवन चरित्र",
-      "group": "Cinematic & culture",
-      "format": "reel"
-    },
-    {
-      "id": "7vRMEim6pv8",
-      "title": "Bright Path Consultancy (wide)",
-      "group": "Education ads",
-      "format": "reel"
-    },
-    {
-      "id": "L2cGvG-hrTs",
-      "title": "Bright Path Consultancy - Reel",
-      "group": "Education ads",
-      "format": "reel"
-    },
-    {
-      "id": "HDOOtjM80dc",
-      "title": "Medical Entrance Review - Live Guru (Reel)",
-      "group": "Education ads",
-      "format": "reel"
-    },
-    {
-      "id": "SwD8N8y3P5M",
-      "title": "Study in Malaysia - MY Journey Consultancy",
-      "group": "Education ads",
-      "format": "reel"
-    },
-    {
-      "id": "lcH1O6M3ygg",
-      "title": "German Classes AI",
-      "group": "AI ads",
-      "format": "wide"
-    },
-    {
-      "id": "naD7hWuppXQ",
-      "title": "AI Ads Video Promotion",
-      "group": "AI ads",
-      "format": "wide"
-    },
-    {
-      "id": "yozuNbpNmf8",
-      "title": "AI Ads Promotion Video",
-      "group": "AI ads",
-      "format": "wide"
-    },
-    {
-      "id": "oQM32MKpNWo",
-      "title": "Short Story Ads Video Promotion",
-      "group": "Product & brand ads",
-      "format": "wide"
-    },
-    {
-      "id": "-h4g2JLQSyU",
-      "title": "Tihar Festival Video Post",
-      "group": "Cinematic & culture",
-      "format": "wide"
-    },
-    {
-      "id": "CsllzJwqbO8",
-      "title": "AI Video Ads Promotion",
-      "group": "AI ads",
-      "format": "wide"
-    },
-    {
-      "id": "FsRgmarIeDE",
-      "title": "Promotion AI Video - Live Guru",
-      "group": "AI ads",
-      "format": "wide"
-    },
-    {
-      "id": "xqCTdHOll2E",
-      "title": "लोक सेवा Ads",
-      "group": "AI ads",
-      "format": "wide"
-    },
-    {
-      "id": "hZTYQD2bEjg",
-      "title": "Live News Telecast Ads - Interview & Message on TV",
-      "group": "AI ads",
-      "format": "wide"
-    },
-    {
-      "id": "D-2ubChwbnw",
-      "title": "Mahadev Tandav Dance | हर हर महादेव",
-      "group": "Cinematic & culture",
-      "format": "wide"
-    },
-    {
-      "id": "R6dnrlxdO0E",
-      "title": "Engineering Entrance - Nepal Institute",
-      "group": "Education ads",
-      "format": "wide"
-    },
-    {
-      "id": "QpoUg7VQbf0",
-      "title": "Loksewa Preparation - NICE Loksewa",
-      "group": "Education ads",
-      "format": "wide"
-    },
-    {
-      "id": "l73ndz6FJg4",
-      "title": "NICE Bridge Course",
-      "group": "Education ads",
-      "format": "wide"
-    },
-    {
-      "id": "IwEUmYVJVGc",
-      "title": "Engineering Entrance Promotion - Nepal Institute",
-      "group": "Education ads",
-      "format": "wide"
-    },
-    {
-      "id": "D_bVpZWChq4",
-      "title": "Engineering Entrance - Nepal Institute (2)",
-      "group": "Education ads",
-      "format": "wide"
-    },
-    {
-      "id": "OcUWlz0myDk",
-      "title": "Bright Path Consultancy",
-      "group": "Education ads",
-      "format": "wide"
-    },
-    {
-      "id": "k4yhtelXeZo",
-      "title": "Loksewa Preparation (PSC) - NICE Loksewa",
-      "group": "Education ads",
-      "format": "wide"
-    },
-    {
-      "id": "ODYYyAq-biE",
-      "title": "Medical Entrance - Student's Review - Live Guru",
-      "group": "Education ads",
-      "format": "wide"
-    },
-    {
-      "id": "BlyumfvEP0g",
-      "title": "Medical Entrance Promotion - Live Guru",
-      "group": "Education ads",
-      "format": "wide"
-    }
-  ]
+    "profile":  {
+                    "name":  "Bishal Rajputra",
+                    "title":  "Video Editor \u0026 Creator",
+                    "place":  "Nepal",
+                    "intro":  "I edit ads, reels and cinematic videos for brands in Nepal, and I build free tools that make video editing easy for everyone.",
+                    "skills":  [
+                                   "Ad videos",
+                                   "Reels \u0026 Shorts",
+                                   "Cinematic edits",
+                                   "Motion graphics",
+                                   "Nepali text \u0026 titles",
+                                   "Premiere Pro",
+                                   "After Effects",
+                                   "DaVinci Resolve",
+                                   "CapCut"
+                               ],
+                    "links":  [
+                                  {
+                                      "label":  "YouTube - Creative Guru Network",
+                                      "url":  "https://www.youtube.com/@CreativeGuruNetwork"
+                                  },
+                                  {
+                                      "label":  "GitHub",
+                                      "url":  "https://github.com/horseeditingcomputer-lgtm"
+                                  }
+                              ],
+                    "studio":  "Creative Guru Network · Putalisadak, Kathmandu",
+                    "contact":  {
+                                    "email":  "bishalrajputra@gmail.com",
+                                    "phone":  "9768569048",
+                                    "address":  "Chitrapur, Dadhikot, Bhaktapur, Nepal"
+                                }
+                },
+    "projects":  [
+                     {
+                         "title":  "Bishal Rajputra Video Editor",
+                         "category":  "Tools",
+                         "image":  "images/video-editor.svg",
+                         "description":  "A free, simple video editor in your browser: upload a video, add animated Nepali or English text, music and sound effects, and export an MP4. Your video never leaves your phone or computer.",
+                         "tags":  [
+                                      "Web app",
+                                      "Free",
+                                      "Nepali text"
+                                  ],
+                         "status":  "Coming soon",
+                         "buttons":  [
+                                         {
+                                             "label":  "Open editor",
+                                             "url":  "https://horseeditingcomputer-lgtm.github.io/video-editor/"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Text Animator",
+                         "category":  "Tools",
+                         "image":  "images/text-animator.svg",
+                         "description":  "Type a title, pick one of 8 looks and 10 animations, and render a transparent video ready for Premiere Pro. Made for ad editors (Windows).",
+                         "tags":  [
+                                      "Windows",
+                                      "Premiere Pro",
+                                      "Open source"
+                                  ],
+                         "buttons":  [
+                                         {
+                                             "label":  "Get it on GitHub",
+                                             "url":  "https://github.com/horseeditingcomputer-lgtm/text-animator"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "7 Horse Education - Japan July Intake",
+                         "category":  "Video Edits",
+                         "image":  "images/japan-intake.jpg",
+                         "video":  "videos/japan-july-intake.mp4",
+                         "description":  "Study-abroad ad: presenter on a studio background with photo walls, popping 3D cards, smooth zooms and big Nepali titles.",
+                         "tags":  [
+                                      "Ad",
+                                      "9:16 Reel",
+                                      "Motion graphics"
+                                  ],
+                         "buttons":  [
+
+                                     ]
+                     }
+                 ],
+    "youtube":  [
+                    {
+                        "id":  "TWO9lkN-9bY",
+                        "title":  "Zooming From Earth - Location Trend",
+                        "group":  "Cinematic \u0026 culture",
+                        "format":  "reel"
+                    },
+                    {
+                        "id":  "SXkzud2AkQI",
+                        "title":  "Japan Visa Grant Promotion",
+                        "group":  "Education ads",
+                        "format":  "reel"
+                    },
+                    {
+                        "id":  "L8yqQwexdIM",
+                        "title":  "Japan Ads - Consultancy",
+                        "group":  "Education ads",
+                        "format":  "reel"
+                    },
+                    {
+                        "id":  "x6ZxrAz5OBY",
+                        "title":  "Portable Folding Table - Online Shopping",
+                        "group":  "Product \u0026 brand ads",
+                        "format":  "reel"
+                    },
+                    {
+                        "id":  "gfSa8QygjM4",
+                        "title":  "Portable Spray Gun - Online Shopping",
+                        "group":  "Product \u0026 brand ads",
+                        "format":  "reel"
+                    },
+                    {
+                        "id":  "_sxUZL2m1sQ",
+                        "title":  "Production Agency Ads",
+                        "group":  "Product \u0026 brand ads",
+                        "format":  "reel"
+                    },
+                    {
+                        "id":  "qnsS-Vg_euw",
+                        "title":  "Jewellery Ads - Online Shopping",
+                        "group":  "Product \u0026 brand ads",
+                        "format":  "reel"
+                    },
+                    {
+                        "id":  "7mrSXZl0JpU",
+                        "title":  "Study in South Korea - Consultancy",
+                        "group":  "Education ads",
+                        "format":  "reel"
+                    },
+                    {
+                        "id":  "SPO2vnnY3bo",
+                        "title":  "Global Mind - UK",
+                        "group":  "Education ads",
+                        "format":  "reel"
+                    },
+                    {
+                        "id":  "hhaIxrHxavc",
+                        "title":  "Global Mind Consultancy - Japan",
+                        "group":  "Education ads",
+                        "format":  "reel"
+                    },
+                    {
+                        "id":  "GUrpzE2C0ok",
+                        "title":  "Ishqu Production Ads",
+                        "group":  "Product \u0026 brand ads",
+                        "format":  "reel"
+                    },
+                    {
+                        "id":  "uJOPX6chndA",
+                        "title":  "श्री ५ पृथ्वीनारायण शाहको जीवन चरित्र",
+                        "group":  "Cinematic \u0026 culture",
+                        "format":  "reel"
+                    },
+                    {
+                        "id":  "7vRMEim6pv8",
+                        "title":  "Bright Path Consultancy (wide)",
+                        "group":  "Education ads",
+                        "format":  "reel"
+                    },
+                    {
+                        "id":  "L2cGvG-hrTs",
+                        "title":  "Bright Path Consultancy - Reel",
+                        "group":  "Education ads",
+                        "format":  "reel"
+                    },
+                    {
+                        "id":  "HDOOtjM80dc",
+                        "title":  "Medical Entrance Review - Live Guru (Reel)",
+                        "group":  "Education ads",
+                        "format":  "reel"
+                    },
+                    {
+                        "id":  "SwD8N8y3P5M",
+                        "title":  "Study in Malaysia - MY Journey Consultancy",
+                        "group":  "Education ads",
+                        "format":  "reel"
+                    },
+                    {
+                        "id":  "lcH1O6M3ygg",
+                        "title":  "German Classes AI",
+                        "group":  "AI ads",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "naD7hWuppXQ",
+                        "title":  "AI Ads Video Promotion",
+                        "group":  "AI ads",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "yozuNbpNmf8",
+                        "title":  "AI Ads Promotion Video",
+                        "group":  "AI ads",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "oQM32MKpNWo",
+                        "title":  "Short Story Ads Video Promotion",
+                        "group":  "Product \u0026 brand ads",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "-h4g2JLQSyU",
+                        "title":  "Tihar Festival Video Post",
+                        "group":  "Cinematic \u0026 culture",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "CsllzJwqbO8",
+                        "title":  "AI Video Ads Promotion",
+                        "group":  "AI ads",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "FsRgmarIeDE",
+                        "title":  "Promotion AI Video - Live Guru",
+                        "group":  "AI ads",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "xqCTdHOll2E",
+                        "title":  "लोक सेवा Ads",
+                        "group":  "AI ads",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "hZTYQD2bEjg",
+                        "title":  "Live News Telecast Ads - Interview \u0026 Message on TV",
+                        "group":  "AI ads",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "D-2ubChwbnw",
+                        "title":  "Mahadev Tandav Dance | हर हर महादेव",
+                        "group":  "Cinematic \u0026 culture",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "R6dnrlxdO0E",
+                        "title":  "Engineering Entrance - Nepal Institute",
+                        "group":  "Education ads",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "QpoUg7VQbf0",
+                        "title":  "Loksewa Preparation - NICE Loksewa",
+                        "group":  "Education ads",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "l73ndz6FJg4",
+                        "title":  "NICE Bridge Course",
+                        "group":  "Education ads",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "IwEUmYVJVGc",
+                        "title":  "Engineering Entrance Promotion - Nepal Institute",
+                        "group":  "Education ads",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "D_bVpZWChq4",
+                        "title":  "Engineering Entrance - Nepal Institute (2)",
+                        "group":  "Education ads",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "OcUWlz0myDk",
+                        "title":  "Bright Path Consultancy",
+                        "group":  "Education ads",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "k4yhtelXeZo",
+                        "title":  "Loksewa Preparation (PSC) - NICE Loksewa",
+                        "group":  "Education ads",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "ODYYyAq-biE",
+                        "title":  "Medical Entrance - Student\u0027s Review - Live Guru",
+                        "group":  "Education ads",
+                        "format":  "wide"
+                    },
+                    {
+                        "id":  "BlyumfvEP0g",
+                        "title":  "Medical Entrance Promotion - Live Guru",
+                        "group":  "Education ads",
+                        "format":  "wide"
+                    }
+                ]
 }
