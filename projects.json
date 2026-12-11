@@ -17,6 +17,18 @@
                                ],
                     "links":  [
                                   {
+                                      "label":  "Facebook",
+                                      "url":  "https://www.facebook.com/rajputrab"
+                                  },
+                                  {
+                                      "label":  "Instagram",
+                                      "url":  "https://www.instagram.com/bishalxhq"
+                                  },
+                                  {
+                                      "label":  "TikTok",
+                                      "url":  "https://www.tiktok.com/@bishalrajputra"
+                                  },
+                                  {
                                       "label":  "YouTube - Creative Guru Network",
                                       "url":  "https://www.youtube.com/@CreativeGuruNetwork"
                                   },

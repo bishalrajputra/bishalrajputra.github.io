@@ -68,6 +68,17 @@
   #modal.on{display:flex}
   #modal video{max-width:100%;max-height:88vh;border-radius:14px;background:#000}
   #modal button{position:absolute;top:16px;right:20px;background:none;border:0;color:#fff;font-size:34px;cursor:pointer}
+  .btn.so{gap:10px}
+  .btn.so:hover{border-color:transparent}
+  .btn.s-fb:hover,.sico.s-fb:hover{background:#1877f2}
+  .btn.s-ig:hover,.sico.s-ig:hover{background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af)}
+  .btn.s-tt:hover,.sico.s-tt:hover{background:#000;box-shadow:-2px -2px 0 #25f4ee,2px 2px 0 #fe2c55}
+  .btn.s-yt:hover,.sico.s-yt:hover{background:#ff0000}
+  .btn.s-gh:hover{background:#333}
+  .hsoc{display:flex;gap:10px;margin-top:26px}
+  .sico{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:rgba(255,255,255,.05);text-decoration:none;transition:background .2s,transform .2s}
+  .sico:hover{transform:translateY(-2px);border-color:transparent}
+  .hsoc + .skills{margin-top:22px}
   .contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
   .ci{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;transition:border-color .2s,transform .2s}
   a.ci:hover{border-color:#3b3456;transform:translateY(-2px)}
@@ -106,6 +117,7 @@
     <a class="btn p" href="#projects">See my projects →</a>
     <a class="btn" href="#contact">Work with me</a>
   </div>
+  <div class="hsoc" id="heroSocial"></div>
   <div class="skills" id="skills"></div>
 </div></header>
 
@@ -160,6 +172,14 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const ORDER = ["All", "Tools", "Games", "Video Edits", "Apps"];
 let DATA = { profile: {}, projects: [] }, filter = "All";
+const svg = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="${d}"/></svg>`;
+const ICONS = {
+  fb: svg("M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V8.9c0-.6.4-.9 1-.9z"),
+  ig: svg("M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM12 2.5c-2.6 0-2.9 0-3.9.1-3.5.2-5.4 2.1-5.6 5.6-.1 1-.1 1.3-.1 3.8s0 2.9.1 3.9c.2 3.5 2.1 5.4 5.6 5.6 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.5-.2 5.4-2.1 5.6-5.6.1-1 .1-1.3.1-3.9s0-2.8-.1-3.8c-.2-3.5-2.1-5.4-5.6-5.6-1-.1-1.3-.1-3.9-.1zm0 1.7c2.5 0 2.8 0 3.8.1 2.5.1 3.8 1.3 3.9 3.9.1 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8C4.4 5.6 5.6 4.4 8.2 4.3c1-.1 1.3-.1 3.8-.1z"),
+  tt: svg("M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.2v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.6a5.8 5.8 0 1 0 5 5.8V9.1a7.4 7.4 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5z"),
+  yt: svg("M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15V9l5.8 3-5.8 3z"),
+  gh: svg("M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"),
+};
 
 fetch("projects.json", { cache: "no-store" }).then((r) => r.json()).then((d) => { DATA = d; render(); });
 
@@ -169,7 +189,9 @@ function render() {
   $("heroTitle").textContent = p.title || ""; $("place").textContent = p.studio || p.place || "Nepal";
   $("intro").textContent = p.intro || "";
   $("skills").innerHTML = (p.skills || []).map((s) => `<span>${esc(s)}</span>`).join("");
-  $("links").innerHTML = (p.links || []).map((l, i) => `<a class="btn ${i ? "" : "p"}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("");
+  const soc = (l) => { const k = /facebook/i.test(l.url) ? "fb" : /instagram/i.test(l.url) ? "ig" : /tiktok/i.test(l.url) ? "tt" : /youtube/i.test(l.url) ? "yt" : /github/i.test(l.url) ? "gh" : ""; return k ? "s-" + k : ""; };
+  $("links").innerHTML = (p.links || []).map((l) => `<a class="btn so ${soc(l)}" href="${esc(l.url)}" target="_blank" rel="noopener">${ICONS[soc(l).slice(2)] || ""}${esc(l.label)}</a>`).join("");
+  $("heroSocial").innerHTML = (p.links || []).filter((l) => soc(l) && soc(l) !== "s-gh").map((l) => `<a class="sico ${soc(l)}" href="${esc(l.url)}" target="_blank" rel="noopener" aria-label="${esc(l.label)}" title="${esc(l.label)}">${ICONS[soc(l).slice(2)]}</a>`).join("");
   const c = p.contact || {}, ph = String(c.phone || "").replace(/\D/g, "");
   $("contact-cards").innerHTML = [
     c.phone && `<a class="ci" href="tel:+977${ph}"><i>📞</i><span><small>Call</small><b>+977 ${esc(c.phone)}</b></span></a>`,
