@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d1763a"/><stop offset=".5" stop-color="#8c3f1a"/><stop offset="1" stop-color="#4a1d0b"/></linearGradient>
+    <radialGradient id="l" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#4b575b"/><stop offset="1" stop-color="#1d2224"/></radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#l)"/>
+  <path d="M220 130Q400 70 580 130V300Q400 360 220 300z" fill="url(#b)"/>
+  <g stroke="#f0d9a8" stroke-width="4" fill="none"><path d="M226 134 290 324 350 102 410 340 470 100 530 318 576 134"/></g>
+  <ellipse cx="220" cy="215" rx="40" ry="86" fill="#f0e2c4" stroke="#c8303a" stroke-width="8"/><ellipse cx="220" cy="215" rx="17" ry="38" fill="#1c1a19"/>
+  <ellipse cx="580" cy="215" rx="40" ry="86" fill="#f0e2c4" stroke="#c8303a" stroke-width="8"/><ellipse cx="580" cy="215" rx="17" ry="38" fill="#1c1a19"/>
+  <text x="400" y="430" font-family="Nirmala UI, Segoe UI" font-weight="900" font-size="38" fill="#f0b440" text-anchor="middle">दाफा खिँ · Dapha Khing</text>
+  <text x="400" y="464" font-family="Segoe UI, Arial" font-size="18" fill="#d5dcdc" text-anchor="middle">Play and learn the Newar khing drum</text>
+</svg>

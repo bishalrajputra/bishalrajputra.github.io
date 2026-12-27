@@ -81,6 +81,141 @@
                                      ]
                      },
                      {
+                         "title":  "Ventilator Lab 3D",
+                         "category":  "Apps",
+                         "image":  "images/ventilator-lab.svg",
+                         "description":  "A 3D ventilator simulator for medical students: 17 lessons, a practice panel with live pressure, flow and volume waves, patient cases, alarms and a test.",
+                         "tags":  ["Medical training", "3D", "Web app"],
+                         "status":  "Coming soon",
+                         "buttons":  []
+                     },
+                     {
+                         "title":  "Temples of Nepal",
+                         "category":  "Apps",
+                         "image":  "images/temples-of-nepal.svg",
+                         "description":  "A guide to 44 temples and holy places in English and Nepali, with history, legends, festivals, photos and a map of Nepal.",
+                         "tags":  ["Culture", "English + Nepali", "Web app"],
+                         "status":  "Coming soon",
+                         "buttons":  []
+                     },
+                     {
+                         "title":  "Summit English",
+                         "category":  "Apps",
+                         "image":  "images/summit-english.svg",
+                         "description":  "Practise for IELTS, TOEFL, PTE, Duolingo and Cambridge exams by climbing a mountain, with 3D games from the Ramayana and Mahabharata.",
+                         "tags":  ["English exams", "3D games", "Web app"],
+                         "status":  "Coming soon",
+                         "buttons":  []
+                     },
+                     {
+                         "title":  "Easy Language - Live Interpreter",
+                         "category":  "Apps",
+                         "image":  "images/easy-language.svg",
+                         "description":  "Speak or type in your language and the other person hears it in theirs. Over 70 languages, with a focus on Nepali.",
+                         "tags":  ["Translation", "Voice", "Web app"],
+                         "status":  "Coming soon",
+                         "buttons":  []
+                     },
+                     {
+                         "title":  "दाफा खिँ · Dapha Khing",
+                         "category":  "Apps",
+                         "image":  "images/dapha-khing.svg",
+                         "description":  "Learn the Newar khing drum: play a 3D drum by touch or keyboard, hear every bol, and practise taals with scoring.",
+                         "tags":  ["Newar music", "3D", "Web app"],
+                         "status":  "Coming soon",
+                         "buttons":  []
+                     },
+                     {
+                         "title":  "NAVIFORCE Watch",
+                         "category":  "Video Edits",
+                         "image":  "images/naviforce-watch.jpg",
+                         "video":  "videos/naviforce-watch.mp4",
+                         "description":  "Luxury watch ad in a clean editorial style, made from product photos with 3D-style movement and elegant Nepali titles.",
+                         "tags":  ["Ad", "9:16 Reel", "Motion graphics"],
+                         "buttons":  []
+                     },
+                     {
+                         "title":  "Mini TikTok Light",
+                         "category":  "Video Edits",
+                         "image":  "images/mini-tiktok-light.jpg",
+                         "video":  "videos/mini-tiktok-light.mp4",
+                         "description":  "Product ad for a pocket video light, set in a warm creator room with colour changes and gold titles.",
+                         "tags":  ["Ad", "9:16 Reel", "Product"],
+                         "buttons":  []
+                     },
+                     {
+                         "title":  "Tower Space Heater",
+                         "category":  "Video Edits",
+                         "image":  "images/tower-space-heater.jpg",
+                         "video":  "videos/tower-space-heater.mp4",
+                         "description":  "Presenter-led heater ad on a simple silver studio background, with bold blue and gold Nepali titles.",
+                         "tags":  ["Ad", "9:16 Reel", "Presenter"],
+                         "buttons":  []
+                     },
+                     {
+                         "title":  "KBU Bag - 3 Colours",
+                         "category":  "Video Edits",
+                         "image":  "images/kbu-bag-3-colours.jpg",
+                         "video":  "videos/kbu-bag-3-colours.mp4",
+                         "description":  "Bright, fast bag ad that shows everything that fits inside, in black, grey and navy.",
+                         "tags":  ["Ad", "9:16 Reel", "Product"],
+                         "buttons":  []
+                     },
+                     {
+                         "title":  "Winter Combo",
+                         "category":  "Video Edits",
+                         "image":  "images/winter-combo.jpg",
+                         "video":  "videos/winter-combo.mp4",
+                         "description":  "Gloves, knee warmers and a face mask in one short winter offer ad for bike and scooter riders.",
+                         "tags":  ["Ad", "9:16 Reel", "Offer"],
+                         "buttons":  []
+                     },
+                     {
+                         "title":  "Beauty Essential Combo",
+                         "category":  "Video Edits",
+                         "image":  "images/beauty-combo.jpg",
+                         "video":  "videos/beauty-combo.mp4",
+                         "description":  "Beauty set ad that mixes a soft blush studio look with real customer reviews.",
+                         "tags":  ["Ad", "9:16 Reel", "Customer reviews"],
+                         "buttons":  []
+                     },
+                     {
+                         "title":  "Rotating Smart Heater",
+                         "category":  "Video Edits",
+                         "image":  "images/rotating-heater.jpg",
+                         "video":  "videos/rotating-heater.mp4",
+                         "description":  "Warm, cosy heater ad with glowing heat effects and clear feature shots.",
+                         "tags":  ["Ad", "9:16 Reel", "Motion graphics"],
+                         "buttons":  []
+                     },
+                     {
+                         "title":  "Electric Shaver Unboxing",
+                         "category":  "Video Edits",
+                         "image":  "images/electric-shaver.jpg",
+                         "video":  "videos/electric-shaver.mp4",
+                         "description":  "Unboxing reel that opens on a question, then reveals the product and shows it working.",
+                         "tags":  ["Unboxing", "9:16 Reel", "Product"],
+                         "buttons":  []
+                     },
+                     {
+                         "title":  "4 in 1 Trimmer",
+                         "category":  "Video Edits",
+                         "image":  "images/trimmer-4in1.jpg",
+                         "video":  "videos/trimmer-4in1.mp4",
+                         "description":  "Presenter ad with a playful hook, pop-up labels and close-up product shots.",
+                         "tags":  ["Ad", "9:16 Reel", "Presenter"],
+                         "buttons":  []
+                     },
+                     {
+                         "title":  "Stainless Steel Rope",
+                         "category":  "Video Edits",
+                         "image":  "images/steel-rope.jpg",
+                         "video":  "videos/steel-rope.mp4",
+                         "description":  "Simple demo ad for a 10 metre clothes line, filmed in real use on a rooftop.",
+                         "tags":  ["Ad", "9:16 Reel", "Product demo"],
+                         "buttons":  []
+                     },
+                     {
                          "title":  "7 Horse Education - Japan July Intake",
                          "category":  "Video Edits",
                          "image":  "images/japan-intake.jpg",

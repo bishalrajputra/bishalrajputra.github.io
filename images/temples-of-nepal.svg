@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a0d1f"/><stop offset="1" stop-color="#d8572a"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <circle cx="400" cy="190" r="130" fill="#ffc861" opacity=".9"/>
+  <path d="M0 372 130 262l80 62 110-96 90 84 120-100 100 88 70-50 100 90v160H0z" fill="#5a0a18" opacity=".55"/>
+  <g fill="#3a0711">
+    <path d="M396 62h8l6 34h-20z"/>
+    <path d="M400 92l70 48H330z"/><rect x="362" y="140" width="76" height="26"/>
+    <path d="M400 142l112 66H288z"/><rect x="340" y="208" width="120" height="30"/>
+    <path d="M400 208l160 80H240z"/><rect x="312" y="288" width="176" height="62"/>
+    <rect x="276" y="350" width="248" height="14"/><rect x="250" y="364" width="300" height="14"/>
+  </g>
+  <rect x="382" y="304" width="36" height="46" rx="4" fill="#ffc861"/>
+  <text x="400" y="430" font-family="Segoe UI, Arial" font-weight="900" font-size="38" fill="#fff" text-anchor="middle">Temples of Nepal</text>
+  <text x="400" y="464" font-family="Nirmala UI, Segoe UI" font-size="18" fill="#ffe3c2" text-anchor="middle">44 holy places · English and नेपाली</text>
+</svg>

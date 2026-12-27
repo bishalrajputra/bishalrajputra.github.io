@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#a3122f"/>
+  <path d="M400 0h400v500H400z" fill="#f7c6d0"/>
+  <rect x="96" y="110" width="270" height="130" rx="28" fill="#fff"/><path d="M150 236h50l-44 40z" fill="#fff"/>
+  <text x="231" y="194" font-family="Nirmala UI, Segoe UI" font-weight="800" font-size="52" fill="#a3122f" text-anchor="middle">नमस्ते</text>
+  <rect x="434" y="190" width="270" height="130" rx="28" fill="#a3122f"/><path d="M600 316h50l-6 40z" fill="#a3122f"/>
+  <text x="569" y="274" font-family="Segoe UI, Arial" font-weight="800" font-size="52" fill="#fff" text-anchor="middle">Hello</text>
+  <rect y="384" width="800" height="116" fill="#4d0716"/>
+  <text x="400" y="434" font-family="Segoe UI, Arial" font-weight="900" font-size="38" fill="#fff" text-anchor="middle">Easy Language</text>
+  <text x="400" y="468" font-family="Segoe UI, Arial" font-size="18" fill="#f7c6d0" text-anchor="middle">Live interpreter · over 70 languages</text>
+</svg>
